@@ -1,0 +1,188 @@
+{
+  "Roles": [
+    {
+      "id": 1,
+      "title": "Master's Degree - Computer Science",
+      "location": "Instituto Superior Técnico",
+      "link": "https://tecnico.ulisboa.pt/pt/",
+      "timespan": "Sep 2020 – Dec 2022",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Helped design the top-rated games in both the Game Design and Methodology of Game Development courses."
+        },
+        {
+          "id": 2,
+          "text": "Worked with AI to create more believable NPCs. Worked with FAtiMA Toolkit to create a rich scenario with engaging characters."
+        },
+        {
+          "id": 3,
+          "text": "Wrote a thesis on Social Agents in Minecraft where I designed and implemented an architecture that could be applied to create more believable NPCs with less user authoring."
+        },
+        {
+          "id": 4,
+          "text": "Also worked with VR, video editing, and other media production."
+        }
+      ],
+      "type": "Education"
+    },
+    {
+      "id": 2,
+      "title": "Bachelor's Degree - Computer Science",
+      "location": "Faculdade de Ciências da Universidade de Lisboa",
+      "link": "https://ciencias.ulisboa.pt/en",
+      "timespan": "Oct 2017 – Aug 2020",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Stood out in projects related to object-oriented programming and entrepreneurship in the sciences."
+        },
+        {
+          "id": 2,
+          "text": "Had experience with Java, C, Python, Haskell, Angular/Typescript, HTML/CSS/JS and SQL."
+        }
+      ],
+      "type": "Education"
+    },
+    {
+      "id": 3,
+      "title": "Founder, CEO, Game Designer, Writer, Producer, Social Media Manager and Treasurer",
+      "location": "Dark Queen's Court",
+      "link": null,
+      "timespan": "Nov 2024 - Present",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Founded and self-funded a game studio."
+        },
+        {
+          "id": 2,
+          "text": "Led development on Mother Dread, a fixed-camera, JRPG survival horror game, with turn-based combat, inspired by PS1 horror and Japanese role-playing games. It has stunning watercolor backgrounds, 2D animated cutscenes and devilish monster designs. The project is currently on indefinite hiatus due to the departure of key staff."
+        },
+        {
+          "id": 3,
+          "text": "Joined the Gamiberica delegation at BCN Game Fest by IndieDevDay in Barcelona, alongside other established Portuguese studios like Aden, AstralShiftPro, Digitality Games, Fragile Shape Studios and Red Pine Studios. Showcased our game to dozens of people at our booth, and had multiple meetings with prospective publishers and industry people."
+        },
+        {
+          "id": 4,
+          "text": "Currently in the ideation phase for our next project."
+        }
+      ],
+      "type": "Experience"
+    },
+    {
+      "id": 4,
+      "title": "Junior Consultant",
+      "location": "ADENTIS",
+      "link": "https://www.adentis.pt/",
+      "timespan": "Oct 2023 - Feb 2026",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Worked for Collab as a developer on their OneAgentWeb application."
+        },
+        {
+          "id": 2,
+          "text": "Primarily coded in HTML and JS, also using libraries like JQuery quite frequently. Completely overhauled the website so it became compliant with WCAG Level A, and partly compatible with Level AA before the end of my tenure."
+        },
+        {
+          "id": 3,
+          "text": "This meant rewriting code to proper HTML standards, adding ARIA-features and replacing non-compliant third party libraries with my own implementations, all while new features kept being developed."
+        },
+        {
+          "id": 4,
+          "text": "Also made the Salesforce and Dynamics integrated widgets compliant, as well as their WebServiceHost component for sending emails. There I also worked on a transfer from CKEditor 4 to CKEditor 5."
+        },
+        {
+          "id": 5,
+          "text": "Worked on adding new features to the Salesforce integration, working with the Salesforce API and backend."
+        },
+        {
+          "id": 6,
+          "text": "Also worked with Vue on their CIH platform, and coded in C# for backend parts that ran on CSHTML."
+        }
+      ],
+      "type": "Experience"
+    },
+    {
+      "id": 5,
+      "title": "Verão na ULisboa Monitor",
+      "location": "Instituto Superior Técnico",
+      "link": "https://tecnico.ulisboa.pt/pt/",
+      "timespan": "Jul 2022",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Helped and taught high school students through a GameMaker Studio 2 tutorial for a week. Also answered their questions and helped them bug-fix so they could create the game to their liking."
+        }
+      ],
+      "type": "Experience"
+    },
+    {
+      "id": 6,
+      "title": "Game Developer",
+      "location": "Gamedev Técnico",
+      "link": "https://gamedev.tecnico.ulisboa.pt/",
+      "timespan": "Feb 2021 - Present",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Participated in 30 game jams (and counting), as a game designer and programmer. I've also done art, level, systems, UI and audio design."
+        },
+        {
+          "id": 2,
+          "text": "Led multiple teams of people new to game development and mentored them to positive jam experiences."
+        },
+        {
+          "id": 3,
+          "text": "Developed many small games, including 25+ in Unity, 5+ in Godot, and 3 in Unreal Engine 4/5."
+        },
+        {
+          "id": 4,
+          "text": "Pitched and lead the team developing Paper Park: a 3D collect-a-thon platformer, set it an arts and crafts theme park diorama, developed in Unreal Engine 5. Oversaw producing the game and documentation like the game design document, bibles, and storyboards, as well as coordinating the team. Also wrote Blueprint code and attained experience with the engine. Project was canceled as it was becoming impossible to coordinate a large-scale project on student volunteer work."
+        }
+      ],
+      "type": "Organizations"
+    },
+    {
+      "id": 7,
+      "title": "Member",
+      "location": "LabJogos",
+      "link": null,
+      "timespan": "Mar 2022 - Present",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Helped organize and run several MOJOs (Montra de Jogos/Games Showcase), a student organized event where enrolees in the Methodology of Game Design course at Instituto Superior Técnico showcase their projects as part of their final grading."
+        },
+        {
+          "id": 2,
+          "text": "Helped organize and participated in Talk and Play events, where members gave a presentation regarding a topic, and the the audience could play the related games. Presentations have included 'Why I Love Boomer Shooters', 'Analysis of 13 Sentinels - Aegis Rim', and 'Why Dragon's Crown Is The Ideal Multiplayer Experience'."
+        },
+        {
+          "id": 3,
+          "text": "On the occasions Talk and Play events were livestreamed, I ran the streams to YouTube. Handled OBS setup, and setting up all the capture elements required."
+        }
+      ],
+      "type": "Organizations"
+    },
+    {
+      "id": 8,
+      "title": "Jury Prize Winner",
+      "location": "Global Game Jam 2025 @ Laboratório de Jogos - Técnico",
+      "link": "https://globalgamejam.org/jam-sites/2025/ggj-2025-laboratorio-de-jogos-tecnico",
+      "timespan": "Jan 2025",
+      "bullets": [
+        {
+          "id": 1,
+          "text": "Submitted with my team the game Where Do Bubbles Go, a voice powered maze game."
+        },
+        {
+          "id": 2,
+          "text": "Won first prize from the jury composed of game devs from FUNCOM and Miniclip, and won second prize in the popularity vote."
+        }
+      ],
+      "type": "Recognition"
+    }
+  ]
+}

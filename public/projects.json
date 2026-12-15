@@ -1,0 +1,508 @@
+{
+  "Projects": [
+    {
+      "id": 1,
+      "type": "Game",
+      "gameName": "Mother Dread",
+      "imagePath": "/images/motherDread/MotherDreadHorizontalKeyArt.png",
+      "description": "Mother Dread is a fixed-camera, JRPG survival horror game, with turn-based combat. It’s inspired by PS1 horror and Japanese role-playing games.\nThe backgrounds use techniques similar to pre-rendered backgrounds used on the console, but instead of a snapshot of a 3D model, it’s a watercolor painting based on the level geometry.\nI was the lead of the game, as such I funded the project, came up with the concept which involved creating a setting, a cast of characters, which I had input on the designs as well, a story for the game and certain monster/NPC ideas. I also did game design, writing a comprehensive GDD, level design, pitch work and financial management. \nThe project is currently on indefinite hiatus due to the departure of key staff.\n",
+      "links": [],
+      "skills": ["Godot/GDScript", "Game Design", "Narrative Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/motherDread/Screenshot1.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 2,
+          "path": "/images/motherDread/Screenshot2.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 3,
+          "path": "/images/motherDread/Screenshot3.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 4,
+          "path": "/images/motherDread/Screenshot4.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 5,
+          "path": "/images/motherDread/Screenshot5.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 6,
+          "path": "/images/motherDread/Screenshot6.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 7,
+          "path": "/images/motherDread/Screenshot7.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 8,
+          "path": "/images/motherDread/Piggy.jgp",
+          "alt": "To be added"
+        },
+        {
+          "id": 9,
+          "path": "/images/motherDread/Frame1.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 10,
+          "path": "/images/motherDread/Frame2.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 11,
+          "path": "/images/motherDread/Frame4.png",
+          "alt": "To be added"
+        },
+        {
+          "id": 12,
+          "path": "/images/motherDread/Frame5.png",
+          "alt": "To be added"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "type": "Software",
+      "gameName": "Website",
+      "imagePath": null,
+      "description": "This very website, designer to showcase my projects, was built by me, without using any preexisting templates. I built it with React, Next.js and Tailwind.",
+      "links": [{ "id": 1, "link": "", "label": "Code Repository" }],
+      "skills": [
+        "HTML",
+        "JavaScript",
+        "CSS",
+        "React.js",
+        "TypeScript",
+        "Next.js",
+        "WCAG"
+      ],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": null
+        },
+        {
+          "id": 2,
+          "path": null
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "type": "Game",
+      "gameName": "To Hell With It",
+      "imagePath": "/images/toHellWithIt/image1.png",
+      "description": "To Hell With It is a game where you have until the end of your third day to gather enough resources for a big final battle. To do this you must explore a town, its inhabitants have their own routines and can give you different quests throughout the 3 days.\nGather resources and manage your limited inventory to save up for the huge final battle.\nWeapons have a set number of uses before breaking, and healing items are only good once. So be frugal.\nThe game was made for LGBTQ+ Horror Jam back in 2023. The premise was based on the idea of what if queer people did go to hell, so that was indeed the place to be, filled with nice people. \nIt was a very hard challenge, as it was a month-long game jam and I spent about half of it working on a Majora’s Mask like quest system for it. Most Unity tutorials I saw for quests were very simple, just being counters/bools to check if something had been done or not. We wanted to have dialog be different for characters according to where they were on quests, have triggers for specific events, and at specific times, have quest items, and just overall have it feel like a full game. \nI did end up finding a tutorial by Unity for a robust quest system using Scriptable Objects, but the tutorial series had been abandoned, despite the full code being released. So I had to reverse engineer their code and adapt it to our specific needs, cutting out and adding features to expand scope as required. It was quite the challenge, and sadly the game suffered cause I could not give as much attention to the rest of the game as I did for this, and my programming partner also required more guidance than expected. Still, it was a great jam experience.\n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://darkqueensara.itch.io/to-hell-with-it",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "https://github.com/DarkerQueenSara/Hell-Game",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Unity", "C#", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/toHellWithIt/trailer.mp4"
+        },
+        {
+          "id": 2,
+          "path": "/images/toHellWithIt/image2.png"
+        },
+        {
+          "id": 3,
+          "path": "/images/toHellWithIt/image3.png"
+        },
+        {
+          "id": 4,
+          "path": "/images/toHellWithIt/image4.png"
+        },
+        {
+          "id": 5,
+          "path": "/images/toHellWithIt/image5.png"
+        },
+        {
+          "id": 6,
+          "path": "/images/toHellWithIt/image6.png"
+        },
+        {
+          "id": 7,
+          "path": "/images/toHellWithIt/image7.png"
+        },
+        {
+          "id": 8,
+          "path": "/images/toHellWithIt/image8.png"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "type": "Software",
+      "gameName": "Letterboxd Visualization",
+      "imagePath": "/images/letterboxdVis/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://github.com/DarkerQueenSara/Letterboxd-Visualization",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["JavaScript"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/letterboxdVis/image1.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/letterboxdVis/image2.png"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "type": "Game/Software",
+      "gameName": "Socialcraft",
+      "imagePath": "/images/letterboxdVis/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://github.com/DarkerQueenSara/socialcraft",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["JavaScript", "Python", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/letterboxdVis/image1.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/letterboxdVis/image2.png"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "type": "Game",
+      "gameName": "Void Champions",
+      "imagePath": "/images/voidChampions/image7.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://miguelseabra1999.itch.io/voidchampions",
+          "label": "Itch.io Page"
+        }
+      ],
+      "skills": ["Unity", "C#", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/voidChampions/trailer.mp4"
+        },
+        {
+          "id": 2,
+          "path": "/images/voidChampions/image1.jpg"
+        },
+        {
+          "id": 3,
+          "path": "/images/voidChampions/image2.jpg"
+        },
+        {
+          "id": 4,
+          "path": "/images/voidChampions/image3.jpg"
+        },
+        {
+          "id": 5,
+          "path": "/images/voidChampions/image4.jpg"
+        },
+        {
+          "id": 6,
+          "path": "/images/voidChampions/image5.jpg"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "type": "Game",
+      "gameName": "Isolation Thief",
+      "imagePath": "/images/isolationThief/image7.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://bernardo-pinto.itch.io/isolation-thief",
+          "label": "Itch.io Page"
+        }
+      ],
+      "skills": [
+        "Unity",
+        "C#",
+        "Game Design",
+        "Systems Design",
+        "Level Design"
+      ],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/isolationThief/trailer.mp4"
+        },
+        {
+          "id": 2,
+          "path": "/images/voidChampions/image1.png"
+        },
+        {
+          "id": 3,
+          "path": "/images/voidChampions/image2.png"
+        },
+        {
+          "id": 4,
+          "path": "/images/voidChampions/image3.png"
+        },
+        {
+          "id": 5,
+          "path": "/images/voidChampions/image4.png"
+        },
+        {
+          "id": 6,
+          "path": "/images/voidChampions/image5.png"
+        },
+        {
+          "id": 7,
+          "path": "/images/voidChampions/image6.png"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "type": "Game",
+      "gameName": "Where Do Bubbles Go",
+      "imagePath": "/images/bubbles/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://shiroexe.itch.io/wheredobubblesgo",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "https://github.com/andremcorreia/GGJ-2025",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Unity", "C#", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/bubbles/image2.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/bubbles/image3.png"
+        },
+        {
+          "id": 3,
+          "path": "/images/bubbles/image4.png"
+        },
+        {
+          "id": 4,
+          "path": "/images/bubbles/image5.png"
+        },
+        {
+          "id": 5,
+          "path": "/images/bubbles/image6.png"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "type": "Game",
+      "gameName": "Jetpacks Vs Masks",
+      "imagePath": "/images/jetpacks/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://darkqueensara.itch.io/jetpacks-vs-masks",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "https://github.com/ist190753/ggj-2026",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Godot/GDScript", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/jetpacks/image1.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/jetpacks/image2.png"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "type": "Game",
+      "gameName": "CPU Takeover",
+      "imagePath": "/images/cpuTakeover/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://carlosmvs.itch.io/cpu-takeover",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "https://github.com/DarkerQueenSara/BulletHellJam",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Unity", "C#", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/cpuTakeover/trailer.mp4"
+        },
+        {
+          "id": 2,
+          "path": "/images/cpuTakeover/image2.png"
+        },
+        {
+          "id": 3,
+          "path": "/images/cpuTakeover/image3.png"
+        },
+        {
+          "id": 4,
+          "path": "/images/cpuTakeover/image4.png"
+        },
+        {
+          "id": 5,
+          "path": "/images/cpuTakeover/image5.png"
+        },
+        {
+          "id": 6,
+          "path": "/images/cpuTakeover/image6.png"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "type": "Game",
+      "gameName": "Pummeling a la Carte",
+      "imagePath": "/images/pummeling/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://darkqueensara.itch.io/pummeling-a-la-carte",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "https://github.com/DarkerQueenSara/Inspire-Jam",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Unity", "C#", "Game Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/pummeling/image2.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/pummeling/image3.png"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "type": "Game/Software",
+      "gameName": "Star Trek FAtiMA Demo (IAJ 2021)",
+      "imagePath": "/images/fatimaST/image1.png",
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://darkqueensara.itch.io/star-trek-fatima-demo-iaj-2021",
+          "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "/images/fatimaST/report iaj.pdf",
+          "label": "Documentation"
+        }
+      ],
+      "skills": ["Unity", "Game Design", "Narrative Design"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/fatimaST/image1.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/fatimaST/image2.png"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "type": "Game/Software",
+      "gameName": "Turn-based strategy game developed for AASMA 2020/21",
+      "imagePath": null,
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://github.com/tomasbflopes/aasma21-Bolster",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["Python", "User Interface Design", "Game Design"],
+      "screenshots": []
+    },
+    {
+      "id": 14,
+      "type": "Software",
+      "gameName": "Synchronization Test",
+      "imagePath": null,
+      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "links": [
+        {
+          "id": 1,
+          "link": "https://github.com/DarkerQueenSara/Synchronization-Test",
+          "label": "Code Repository"
+        }
+      ],
+      "skills": ["C#"],
+      "screenshots": []
+    }
+  ]
+}
