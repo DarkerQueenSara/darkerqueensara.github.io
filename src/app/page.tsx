@@ -19,7 +19,6 @@ export default function Page() {
       <h3>Sara Marques</h3>
       <h4>Programmer, Game Designer and Writer</h4>
       <div>
-        <p> I am a game designer, programmer and writer. </p>
         <p>
           At Game Dev Técnico, Instituto Superior Técnico's game development
           association, I collaborated with dozens of devs in over 30 game jams
