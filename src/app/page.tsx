@@ -8,7 +8,7 @@ import ModalHolder from "@/src/components/modalHolder";
 export default function Page() {
   const numberOfHighlights = 3;
   const [isOpen, setIsOpen] = React.useState(
-    new Array<boolean>(numberOfHighlights).fill(false),
+    new Array<boolean>(Projects.Projects.length).fill(false),
   );
 
   let highlightedProjects = Projects.Projects.filter((project) => project.id >= 0).slice(0, numberOfHighlights);
