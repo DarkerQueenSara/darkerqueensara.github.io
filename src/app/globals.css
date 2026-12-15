@@ -45,7 +45,7 @@ header ul{
     list-style-type: none;
     margin: 0;
     padding: 0;
-    overflow: hidden;
+    overflow-x: auto;
 }
 
 header ul li{
@@ -58,6 +58,7 @@ header ul li a{
     padding: 16px;
     text-decoration: none;
     margin: 3px;
+    height: stretch;
 }
 
 header ul li a:hover{
@@ -131,6 +132,8 @@ footer{
     scroll-snap-type: x mandatory;
     anchor-name: --my-carousel;
     scroll-marker-group: after;
+    padding: 0;
+    height: fit-content
 }
 
 .carousel-track::scroll-button(*) {
@@ -160,13 +163,13 @@ footer{
 
 .carousel-track::scroll-button(left) {
     content: "◄" / "Previous";
-    right: calc(anchor(left) - 70px);
+    right: calc(anchor(left) - 30px);
     bottom: calc(anchor(bottom) + 270px);
 }
 
 .carousel-track::scroll-button(right) {
     content: "►" / "Next";
-    left: calc(anchor(right) - 70px);
+    left: calc(anchor(right) - 30px);
     bottom: calc(anchor(bottom) + 270px);
 }
 
@@ -200,11 +203,11 @@ footer{
     scroll-snap-align: center;
     scroll-behavior: smooth;
     height: fit-content;
-    width: fit-content;
 }
 
 .carousel-track img, .carousel-track video{
     object-fit: contain;
+    width: 100%;
     max-height: 540px;
     margin: auto;
     display: flex;
@@ -226,15 +229,19 @@ footer{
     display: grid;
     grid-template-columns: 33.3% 33.3% 33.3% ;
     padding-top: 1em;
+    margin-left: 1em;
+    margin-right: 1em;
 }
 
 .footer-left{
     text-align: left;
+    overflow: clip;
 }
 
 .footer-right{
     margin-top: 10px;
     text-align: right;
+    overflow: clip;
 }
 
 .footer-bottom{
@@ -283,7 +290,8 @@ footer{
     gap: calc(var(--spacing) * 11);
     grid-template-columns: repeat(3, minmax(0, 1fr));
     display: grid;
-    margin: calc(var(--spacing) * 11);
+    margin-top: calc(var(--spacing) * 11);
+    margin-bottom: calc(var(--spacing) * 11);
 }
 
 .project-grid button{

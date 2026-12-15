@@ -16,7 +16,6 @@ export default function HeaderList() {
   ));
 
   return (
-    <div className="flex">
       <nav aria-label="Global" className="">
         <ul className="flex">
           <li>
@@ -27,6 +26,5 @@ export default function HeaderList() {
           {listItems}
         </ul>
       </nav>
-    </div>
   );
 }

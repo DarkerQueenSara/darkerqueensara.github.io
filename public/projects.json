@@ -6,7 +6,12 @@
       "gameName": "Mother Dread",
       "imagePath": "/images/motherDread/MotherDreadHorizontalKeyArt.png",
       "description": "Mother Dread is a fixed-camera, JRPG survival horror game, with turn-based combat. It’s inspired by PS1 horror and Japanese role-playing games.\nThe backgrounds use techniques similar to pre-rendered backgrounds used on the console, but instead of a snapshot of a 3D model, it’s a watercolor painting based on the level geometry.\nI was the lead of the game, as such I funded the project, came up with the concept which involved creating a setting, a cast of characters, which I had input on the designs as well, a story for the game and certain monster/NPC ideas. I also did game design, writing a comprehensive GDD, level design, pitch work and financial management. \nThe project is currently on indefinite hiatus due to the departure of key staff.\n",
-      "links": [],
+      "links": [{
+        "id": 1,
+        "link": "/Mother Dread Design Document V3.docx.pdf",
+        "label": "Game Design Document"
+      }
+      ],
       "skills": ["Godot/GDScript", "Game Design", "Narrative Design"],
       "screenshots": [
         {
@@ -72,7 +77,7 @@
       ]
     },
     {
-      "id": 2,
+      "id": -1,
       "type": "Software",
       "gameName": "Website",
       "imagePath": null,
@@ -165,7 +170,7 @@
           "label": "Code Repository"
         }
       ],
-      "skills": ["JavaScript"],
+      "skills": ["JavaScript", "d3"],
       "screenshots": [
         {
           "id": 1,
@@ -181,24 +186,41 @@
       "id": 5,
       "type": "Game/Software",
       "gameName": "Socialcraft",
-      "imagePath": "/images/letterboxdVis/image1.png",
-      "description": "This project is my thesis of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "imagePath": "/images/socialcraft/image2.png",
+      "description": "Socialcraft was my master thesis, with the goal of creating more robust NPCs. By this I mean NPCs that exhibit a larger scope of social affordances, that can develop relationships with each other in a meaningful way, and that have interactions with the player and the world that do not feel overtly stock or scripted. \nTo achieve this, I expanded upon the preexisting SocialCraft framework and used it to endow agents with social behaviors like daily social routines, social roles, and interpersonal relationships. The NPCs have an opinion of each other. \nThe player must see the agents as a thriving society. MY main way of achieving this was by taking the limited concept of identity, and expanding it into several other concepts: practices, jobs, and identities each with a more specific role.\nMinecraft NPCs were deployed as players through Docker, controlled via the already existing PrismarineJS framework, a Minecraft-compatible server (flying-squid), bot (mineflayer) and Application Program Interface (API) (minecraft protocol), all written in Javascript.\n",
       "links": [
         {
           "id": 1,
           "link": "https://github.com/DarkerQueenSara/socialcraft",
           "label": "Code Repository"
-        }
-      ],
-      "skills": ["JavaScript", "Python", "Game Design"],
-      "screenshots": [
-        {
-          "id": 1,
-          "path": "/images/letterboxdVis/image1.png"
         },
         {
           "id": 2,
-          "path": "/images/letterboxdVis/image2.png"
+          "link": "/SocialAgentsInMinecraft.pdf",
+          "label": "Thesis Document"
+        }
+      ],
+      "skills": ["JavaScript", "Python", "Game Design", "Docker", "PrismarineJS"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/socialcraft/image3.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/socialcraft/image1.png"
+        },
+        {
+          "id": 3,
+          "path": "/images/socialcraft/image4.png"
+        },
+        {
+          "id": 4,
+          "path": "/images/socialcraft/image5.png"
+        },
+        {
+          "id": 5,
+          "path": "/images/socialcraft/image6.png"
         }
       ]
     },
@@ -207,15 +229,20 @@
       "type": "Game",
       "gameName": "Void Champions",
       "imagePath": "/images/voidChampions/image7.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description": "VOID CHAMPIONS is a single or multiplayer rogue-lite, where up to 4 players compete to try to reach the top and win their freedom. Through each room, they will defeat many enemies, attain unimaginable power and forge deep alliances or bitter rivalries.\nI made this game as part of the Methodology of Game Development course of my master’s degree, and my primary focus was combat design. I designed every weapon’s moveset, fine-tuned how each attack felt in engine after the artist and main programmer put it in, and helped give the game a proper tone and plot (there was a previous fantasy iteration, but I decided to make it more of a satire like Robocop and Super Smash T.V.)\n",
       "links": [
         {
           "id": 1,
           "link": "https://miguelseabra1999.itch.io/voidchampions",
           "label": "Itch.io Page"
+        },
+        {
+          "id": 2,
+          "link": "/10 Mandamentos.pdf",
+          "label": "Documentation (in Portuguese)"
         }
       ],
-      "skills": ["Unity", "C#", "Game Design"],
+      "skills": ["Unity", "C#", "Game Design", "Combat Design"],
       "screenshots": [
         {
           "id": 1,
@@ -248,7 +275,7 @@
       "type": "Game",
       "gameName": "Isolation Thief",
       "imagePath": "/images/isolationThief/image7.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description": "Isolation Thief is a first-person stealth game where you have to rob someone’s house during COVID, so you can’t be seen or heard, or you will be caught.\nThough the concept was brought on by other members of the team, I designed the house (in Sims 4) and created the entire inventory of the house (each stealable item has a dollar value and a weight, which I had to decide).\nAlso designed the game’s mission system to resemble Hitman (2016) where there are various different objectives and you can’t do them all in one go, so each time you play you are incentivized to do runs with different playstyles in order to unlock experience and money to get more upgrades.\n",
       "links": [
         {
           "id": 1,
@@ -270,27 +297,27 @@
         },
         {
           "id": 2,
-          "path": "/images/voidChampions/image1.png"
+          "path": "/images/isolationThief/image1.png"
         },
         {
           "id": 3,
-          "path": "/images/voidChampions/image2.png"
+          "path": "/images/isolationThief/image2.png"
         },
         {
           "id": 4,
-          "path": "/images/voidChampions/image3.png"
+          "path": "/images/isolationThief/image3.png"
         },
         {
           "id": 5,
-          "path": "/images/voidChampions/image4.png"
+          "path": "/images/isolationThief/image4.png"
         },
         {
           "id": 6,
-          "path": "/images/voidChampions/image5.png"
+          "path": "/images/isolationThief/image5.png"
         },
         {
           "id": 7,
-          "path": "/images/voidChampions/image6.png"
+          "path": "/images/isolationThief/image6.png"
         }
       ]
     },
@@ -299,7 +326,7 @@
       "type": "Game",
       "gameName": "Where Do Bubbles Go",
       "imagePath": "/images/bubbles/image1.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description": "Where Do Bubbles Go was a game I worked on for Global Game Jam 2025, where the theme was Bubble. We thought about the idea of blowing a bubble and decided a fun thing to do was to use a microphone as the input system.\nSo, while you use the keyboard to set the direction of the bubble, the speed (and size, to add a risk/reward system) of it depends on the sound being detected. We added a sensitivity slider so people can tune their experience.\nWe won first prize from the jury composed of game devs from FUNCOM and Miniclip and won second prize in the popularity vote.\n",
       "links": [
         {
           "id": 1,
@@ -341,8 +368,7 @@
       "type": "Game",
       "gameName": "Jetpacks Vs Masks",
       "imagePath": "/images/jetpacks/image1.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
-      "links": [
+      "description": "Jetpacks Vs. masks was a game I worked on for Global Game Jam 2026, where the team as Masks. As such, I made the very obvious leap of having the Virtual Boy be our mask. Thankfully, my teammate is also a retro gaming enthusiast.\nWe decided on making a twin stick shooter with depth, where you can go further and closer to the screen, to simulate the typical 3D effects of the system. We used the exact same color palette, which is only 4 colors and that was a really fun challenge.\nWe picked an unorthodox control scheme that was our attempt to map the Virtual Boy controller onto a modern one.\nI worked exclusively on the UI in this game. I wanted to nail the exact feel, from the disclaimer, to adding a feature to shut off the game after a timer like those games did so the eyes didn’t hurt. \n",      "links": [
         {
           "id": 1,
           "link": "https://darkqueensara.itch.io/jetpacks-vs-masks",
@@ -354,7 +380,7 @@
           "label": "Code Repository"
         }
       ],
-      "skills": ["Godot/GDScript", "Game Design"],
+      "skills": ["Godot/GDScript", "Game Design", "User Interface Design"],
       "screenshots": [
         {
           "id": 1,
@@ -371,7 +397,7 @@
       "type": "Game",
       "gameName": "CPU Takeover",
       "imagePath": "/images/cpuTakeover/image1.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description":"CPU Take0ver is a bullet hell game I worked on for Bullet Hell Jam 2021. \nI was mostly in charge of spawning enemies and keeping score. As such I had to design and implement a system where enemy turrets spawned, and the game got progressively harder.\nI had to design and implement the algorithm that decided which enemies spawned and when, and that progressively spawned more enemies, more difficult even- And had to ensure they didn’t spawn on top of the player and each other, and they were spawned in random places.\nAlso worked on the gaming supporting both mouse and keyboard and twin stick controls, which was my first time working with two completely different control schemes.\n",
       "links": [
         {
           "id": 1,
@@ -417,7 +443,7 @@
       "type": "Game",
       "gameName": "Pummeling a la Carte",
       "imagePath": "/images/pummeling/image1.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description":"Pummeling a La Carte is a turn-based RPG similar to Pokémon, but each attack is an Okami style drawing the player makes. Symbols can be combined to add certain elemental affiliations that can deal more damage.\nThis was a particularly fun jam, cause even having a tutorial at hand to implement a player drawing in Unity and recognizing a shape, I still had to do code and RPG battle system on top of that and design the symbols that were used, and make sure they were intuitive and distinctive.\n ",
       "links": [
         {
           "id": 1,
@@ -447,7 +473,7 @@
       "type": "Game/Software",
       "gameName": "Star Trek FAtiMA Demo (IAJ 2021)",
       "imagePath": "/images/fatimaST/image1.png",
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "description":"This project uses the FatiMA toolkit demo for Unity (https://github.com/GAIPS/FAtiMA-Starter-Kit) to create a scenario based on Star Trek, with interactive NPCs. It was made for the IAJ (Artificial Intelligence for Games) course of my master's and got a maximum grade.\nFAtiMA Toolkit is a collection of tools/assets designed for the creation of characters and robots with social and emotional intelligence. It allows you to create believable and engaging characters that think and act like humans. It's available at https://fatima-toolkit.eu/.\nThis scenario is based on Star Trek, a show I’m a fan of. It’s known for great debate and negotiations scenes, which I felt was appropriate for FAtiMA. \nIt’s about the crew of Star Fleet’s U.S.S. Sutherland going to see a dying sun to study its final moments when they are intercepted by a Romulan vessel (they’re the bad guys), that claim they have crossed into the Neutral Zone. \nThe Neutral Zone is basically a large border between the Federation and the Romulan Empire where neither of them is supposed to step into. \nThe Captain must try to figure out what is going on, negotiate with the Romulan and go on his way to study the sun. Alternatively, when you play as the Romulan, you must try to deceive and stop Star Fleet.  The Captain is aided by his First Officer, a Lieutenant, and an Engineer. \nThere are 3 possible endings: 1. The Romulans accept their scheme is exposed and leave 2. The Sutherland blows up the Romulan Warbird but ends up stranded 3. The Romulans blow up the Sutherland but are later arrested \nThe basic structure of the set is that outside of the first introductory line, every agent has 3 possible dialogue choices: Pacifist, Neutral and Aggressive. The way you speak to characters affects their mood, which in turn affects their choices.\n ",
       "links": [
         {
           "id": 1,
@@ -476,8 +502,8 @@
       "id": 13,
       "type": "Game/Software",
       "gameName": "Turn-based strategy game developed for AASMA 2020/21",
-      "imagePath": null,
-      "description": "This project is a visualization of data regarding the Top 250 Narrative Features on Letterboxd. It features a variety of charts and graphs to allow users to get info on the greatest movies of all time.\nIt was developed as part of Instituto Superior Técnico's Visualization of Information course in 2021 using the JavaScript d3 package. \n",
+      "imagePath": "/images/aasma21/image1.png",
+      "description":"This was an autonomous Civ-style game made entirely in Python. We designed it so agents had to attain resources, spend them on buildings and units, and conduct war.\nI did the entire UI using PyQt5.\n",
       "links": [
         {
           "id": 1,
@@ -485,11 +511,20 @@
           "label": "Code Repository"
         }
       ],
-      "skills": ["Python", "User Interface Design", "Game Design"],
-      "screenshots": []
+      "skills": ["Python", "User Interface Design", "Game Design", "PyQt5"],
+      "screenshots": [
+        {
+          "id": 1,
+          "path": "/images/aasma21/image2.png"
+        },
+        {
+          "id": 2,
+          "path": "/images/aasma21/image3.png"
+        }
+      ]
     },
     {
-      "id": 14,
+      "id": -1,
       "type": "Software",
       "gameName": "Synchronization Test",
       "imagePath": null,

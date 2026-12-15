@@ -11,7 +11,7 @@ export default function Page() {
     new Array<boolean>(numberOfHighlights).fill(false),
   );
 
-  let highlightedProjects = Projects.Projects.slice(0, numberOfHighlights);
+  let highlightedProjects = Projects.Projects.filter((project) => project.id >= 0).slice(0, numberOfHighlights);
 
   return (
     <main className="side-margin">
@@ -19,45 +19,44 @@ export default function Page() {
       <h3>Sara Marques</h3>
       <h4>Programmer, Game Designer and Writer</h4>
       <div>
-        <p> Sara Marques is a game designer, programmer and writer. </p>
+        <p> I am a game designer, programmer and writer. </p>
         <p>
           At Game Dev Técnico, Instituto Superior Técnico's game development
-          association, she collaborated with dozens of devs in over 30 game jams
+          association, I collaborated with dozens of devs in over 30 game jams
           as a game designer and programmer, using various tools and platforms,
-          such as Unity, Unreal Engine and Godot. Through this she earned
+          such as Unity, Unreal Engine and Godot. Through this I earned
           experience in game design, human machine interfaces, and visual/audio
           feedback.
         </p>
         <p>
-          She earned her bachelor's degree in computer science from Faculdade de
-          Ciências da Universidade de Lisboa, where she learned the fundamentals
+          I earned my bachelor's degree in computer science from Faculdade de
+          Ciências da Universidade de Lisboa, where I learned the fundamentals
           of software development and learned Java, Python, HTML, Javascript,
           and had contact with many other programming languages and aspects of
-          software engineering.{" "}
+          software engineering.
         </p>
         <p>
-          {" "}
-          She also holds a master's degree in computer science from Instituto
-          Superior Técnico, where she learned the fundamentals and advanced
-          topics of game development, prototyping, and user experience. She has
+          I also hold a master's degree in computer science from Instituto
+          Superior Técnico, where I learned the fundamentals and advanced
+          topics of game development, prototyping, and user experience. I has
           also worked as a monitor for Verão na ULisboa, a summer program that
           teaches high school students how to create their own games using
-          Gamemaker Studio 2.{" "}
+          Gamemaker Studio 2.
         </p>
         <p>
-          In her professional career she did frontend development for Collab’s
+          In my professional career I did frontend development for Collab’s
           OneAgentWeb suite of web applications, primarily working with HTML, JS
-          and CSS. She overhauled the web content so it was Web Content
+          and CSS. I overhauled the web content so it was Web Content
           Accessibility Guidelines (WCAG) Level A compliant, rewriting the
           entire project to be keyboard-navigable, using proper HTML syntax and
           ARIA tools and replacing non-accessible third-party plugins with her
-          own implementations. Also worked with Vue, CSHTML, Jest, CKEditor and
-          the Salesforce API.{" "}
+          MY implementations. I also worked with Vue, CSHTML, Jest, CKEditor and
+          the Salesforce API.
         </p>
         <p>
-          She is passionate, creative, and adaptable, with strong technical,
-          communication, and problem-solving skills. She aims to pursue a career
-          where she can apply her creativity and continue to challenge herself.
+          I am passionate, creative, and adaptable, with strong technical,
+          communication, and problem-solving skills. I aim to pursue a career
+          where I can apply my creativity and continue to challenge myself.
         </p>
       </div>
       <div>

@@ -7,7 +7,7 @@ import ModalHolder from "@/src/components/modalHolder";
 
 export default function Page() {
   let highlightedProjects = Projects.Projects.filter((project) => {
-    return project.type.includes("Game");
+    return project.type.includes("Game") && project.id >= 0;
   });
 
   const [isOpen, setIsOpen] = React.useState(

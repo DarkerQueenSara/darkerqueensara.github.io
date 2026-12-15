@@ -20,12 +20,12 @@ export default function RootLayout({
         <title>Sara Marques&#39; Portfolio</title>
       </head>
       <body>
-        <header className="size-full">
+        <header>
           <HeaderList />
         </header>
         {children}
-        <footer>
-          <div className="footer-inner side-margin">
+        <footer className="side-margin round">
+          <div className="footer-inner">
             <div className="footer-left">
               <span>Sara Marques</span>
               <br />
