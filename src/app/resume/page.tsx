@@ -35,7 +35,7 @@ export default function Page() {
   return (
     <div className="side-margin">
       <h2>Resume</h2>
-      <a className="btn round">
+      <a className="btn round" href="/Sara Marques CV.pdf">
         <FontAwesomeIcon aria-hidden="true" icon={FontAwesome.faDownload} />
         Download CV
       </a>
