@@ -14,7 +14,7 @@ export default function Page() {
   let highlightedProjects = Projects.Projects.slice(0, numberOfHighlights);
 
   return (
-    <main>
+    <main className="side-margin">
       <h2>Open to Opportunities</h2>
       <h3>Sara Marques</h3>
       <h4>Programmer, Game Designer and Writer</h4>

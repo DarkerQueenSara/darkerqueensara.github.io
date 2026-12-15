@@ -53,32 +53,32 @@ export default function ProjectModal(props: {
         screenshot.path.endsWith(".webp")
       ) {
         return (
-          <div
+          <li
             key={screenshot.id}
             className=""
             role="group"
             aria-roledescription="slide"
             aria-label={screenshot.id + " of " + screenshots.length}
-            data-carousel-item
+            tabIndex={-1}
           >
             <img src={screenshot.path} className="" alt="" />
-          </div>
+          </li>
         );
       } else if (screenshot.path.endsWith(".mp4")) {
         return (
-          <div
+          <li
             key={screenshot.id}
             className=""
             role="group"
             aria-roledescription="slide"
             aria-label={screenshot.id + " of " + screenshots.length}
-            data-carousel-item
+            tabIndex={-1}
           >
             <video className="" controls>
               <source src={screenshot.path} type="video/mp4" />
               Your browser does not support HTML video.
             </video>
-          </div>
+          </li>
         );
       } else {
         return null;
@@ -112,7 +112,6 @@ export default function ProjectModal(props: {
         <button
           className="btn"
           onClick={() => {
-            console.log("modal " + assignedProject.id + " onClick");
             const nextIsOpen = isOpen.map((c, i) => {
               if (i === assignedProject.id - 1) {
                 // Increment the clicked counter
@@ -133,35 +132,15 @@ export default function ProjectModal(props: {
       <div>{paragraphs}</div>
       <section
         aria-roledescription="carousel"
-        id="gallery"
         className="carousel"
-        data-carousel="slide"
         aria-label={gameName + " Screenshots"}
       >
-        <div
+        <ul
           className="carousel-track"
-          tabIndex={0}
-          role="group"
           aria-label="Slides"
         >
           {mediaGallery}
-        </div>
-        {/*<div className="carousel-controls">
-          <button
-            type="button"
-            className="previous-button"
-            data-direction="previous"
-          >
-            Previous slide
-          </button>
-          <button type="button" className="next-button" data-direction="next">
-            Next slide
-          </button>
-        </div>
-        <p className="visually-hidden" role="status" aria-live="polite"></p>
-
-        <nav className="carousel-markers" aria-label="Choose a slide"></nav>
-        */}
+        </ul>
       </section>
     </dialog>
   );

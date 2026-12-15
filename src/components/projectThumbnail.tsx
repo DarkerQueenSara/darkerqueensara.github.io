@@ -18,7 +18,7 @@ export default function ProjectThumbnail(props: {
 
   return (
     <button
-      className="round"
+      className="pointer"
       onClick={() => {
         console.log("thumb " + assignedProject.id + " onClick");
         const nextIsOpen = isOpen.map((c, i) => {
@@ -34,7 +34,7 @@ export default function ProjectThumbnail(props: {
       }}
     >
       <img className="project-thumbnail" src={imagePath} alt={""} />
-      <div className="project-name">{gameName}</div>
+      {gameName}
     </button>
   );
 }

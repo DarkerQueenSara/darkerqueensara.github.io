@@ -25,7 +25,7 @@ export default function RootLayout({
         </header>
         {children}
         <footer>
-          <div className="footer-inner">
+          <div className="footer-inner side-margin">
             <div className="footer-left">
               <span>Sara Marques</span>
               <br />

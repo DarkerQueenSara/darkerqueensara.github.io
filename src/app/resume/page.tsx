@@ -33,7 +33,7 @@ export default function Page() {
     });
 
   return (
-    <div>
+    <div className="side-margin">
       <h2>Resume</h2>
       <a className="btn round">
         <FontAwesomeIcon aria-hidden="true" icon={FontAwesome.faDownload} />
@@ -78,7 +78,7 @@ export default function Page() {
               "Node.js",
               "Bootstrap.js",
               "CKEditor",
-              "JQuery",
+              "jQuery",
               "JEST",
             ]}
           ></SkillTab>
